@@ -110,6 +110,17 @@ main{margin-left:64px;position:relative;min-height:100vh}
 .work .meta small{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text)}
 .work .meta h3{font-size:17px;font-weight:600;color:var(--ink)}
 .work .meta p{font-size:14px;color:#5F5F5F}
+.vids{grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:22px;align-items:start}
+.vid{overflow:hidden;display:flex;flex-direction:column}
+.vid video{display:block;width:100%;aspect-ratio:16/9;background:#151515;object-fit:contain}
+.vid.tall video{aspect-ratio:9/16;max-height:640px}
+.vid .meta{padding:16px 20px 20px;display:flex;flex-direction:column;gap:6px}
+.vid .meta small{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text)}
+.vid .meta h3{font-size:17px;font-weight:600;color:var(--ink)}
+.vid .meta p{font-size:14px;color:#5F5F5F}
+.vempty{grid-column:1/-1;padding:48px 24px;text-align:center;color:#5F5F5F;border:1px dashed var(--line);border-radius:16px;background:#fff}
+@media (max-width:900px){.vids{grid-template-columns:1fr}}
+@media (min-width:641px) and (max-width:900px){.vids{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .cta-box{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:28px 30px;border-radius:18px;background:#fff;border:1px solid var(--line)}
 .contact{display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px;padding-top:96px}
 .contact .row{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:14px}
@@ -251,7 +262,7 @@ body.lb-open{overflow:hidden}
     </nav>
     <nav aria-label="Tautan" style="display:flex;flex-direction:column;gap:2px">
       <p class="rhead"><span class="lbl">Tautan</span></p>
-      <a class="rlink" href="https://drive.google.com/drive/folders/1yB9iNetlG6OvQb0rKq1575wNYeXlBnlO?usp=sharing" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M10 9l5 3-5 3z"/></svg><span class="lbl">Folder Video</span></a>
+      <button class="rlink" data-go="video"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M10 9l5 3-5 3z"/></svg><span class="lbl">Video</span></button>
       <a class="rlink" href="assets/CV-Muhammad-Rendi-Ramdani.pdf" download><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M12 12v6M9 15l3 3 3-3"/></svg><span class="lbl">Unduh CV</span></a>
       <a class="rlink" href="https://www.linkedin.com/in/mrendir2/" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg><span class="lbl">LinkedIn</span></a>
       <a class="rlink" href="https://wa.me/6283805429308" target="_blank" rel="noopener"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-13.4 7.9L3 21l1.2-4.4A9 9 0 1 1 21 12z"/></svg><span class="lbl">WhatsApp</span></a>
@@ -272,7 +283,7 @@ body.lb-open{overflow:hidden}
         <p style="max-width:600px;font-size:18px;color:#4A4A4A">Lebih dari 4 tahun membuat video promosi, motion graphic, desain grafis, animasi 2D/3D, dan konten media sosial — dari ide, produksi, sampai evaluasi performa.</p>
         <div style="display:flex;gap:14px;flex-wrap:wrap;margin-top:6px">
           <button class="btn btn-primary" data-go="karya">Lihat Karya</button>
-          <a class="btn btn-ghost" href="https://drive.google.com/drive/folders/1yB9iNetlG6OvQb0rKq1575wNYeXlBnlO?usp=sharing" target="_blank" rel="noopener"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4"/></svg>Tonton Video</a>
+          <button class="btn btn-ghost" data-go="video"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20 6 4"/></svg>Tonton Video</button>
           <a class="btn btn-ghost" href="assets/CV-Muhammad-Rendi-Ramdani.pdf" download><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>Unduh CV</a>
         </div>
         <div class="stats">
@@ -333,8 +344,19 @@ body.lb-open{overflow:hidden}
       <div class="grid works" id="works"></div>
       <div class="cta-box">
         <div><h3 style="font-size:20px;font-weight:600">Video, company profile &amp; animasi lengkap</h3><p style="font-size:15px;color:#5A5A5A">Kumpulan video promosi, company profile, dokumentasi kegiatan, dan animasi edukasi.</p></div>
-        <a class="btn btn-primary" href="https://drive.google.com/drive/folders/1yB9iNetlG6OvQb0rKq1575wNYeXlBnlO?usp=sharing" target="_blank" rel="noopener">Buka Folder Video</a>
+        <button class="btn btn-primary" data-go="video">Lihat Semua Video</button>
       </div>
+    </section>
+  </div>
+
+  <!-- ===== HALAMAN VIDEO (isi dari karya.js → videos) ===== -->
+  <div class="page" id="video">
+    <section class="wrap" style="display:flex;flex-direction:column;gap:32px">
+      <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px">
+        <div style="display:flex;flex-direction:column;gap:10px;max-width:640px"><p class="label">Video</p><h2 class="display h2">Proyek Video</h2><p style="font-size:16px;color:#555">Video promosi, company profile, dokumentasi kegiatan, dan animasi edukasi. Klik untuk memutar langsung di halaman ini.</p></div>
+        <div class="filters" role="group" aria-label="Filter kategori video" id="vfilters"></div>
+      </div>
+      <div class="grid vids" id="vids"></div>
     </section>
   </div>
 
@@ -393,7 +415,7 @@ body.lb-open{overflow:hidden}
   <span class="ct" id="lbCt"></span>
 </div>
 
-<script src="karya.js?v=20261118i"></script>
+<script src="karya.js?v=20261214a"></script>
 <script>
 const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 document.getElementById('jasaList').innerHTML=(typeof jasa!=='undefined'?jasa:[]).map(([t,d,k,h])=>`<div class="card skill"><h3>${esc(t)}</h3><p>${esc(d)}</p><em>${esc(k)}</em><span class="price">${esc(h||'Harga sesuai kebutuhan')}</span></div>`).join('');
@@ -406,7 +428,19 @@ function renderWorks(cat){
 document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(b)renderWorks(b.dataset.cat)});
 renderWorks('Semua');
 
-const pages=['tentang','keahlian','karya','jasa','kontak'];
+const vidList=typeof videos!=='undefined'?videos:[];
+const vcats=['Semua',...new Set(vidList.map(v=>v[0]))];
+function renderVids(cat){
+  document.getElementById('vfilters').innerHTML=vcats.length>2?vcats.map(c=>`<button type="button" aria-pressed="${c===cat}" data-cat="${esc(c)}">${esc(c)}</button>`).join(''):'';
+  const list=vidList.filter(v=>cat==='Semua'||v[0]===cat);
+  document.getElementById('vids').innerHTML=list.length?list.map(([c,t,d,f,o])=>`<div class="card vid${o==='vertikal'?' tall':''}"><video src="assets/video/${f}.mp4" poster="assets/video/${f}.jpg" controls playsinline preload="none"></video><div class="meta"><small>${esc(c)}</small><h3>${esc(t)}</h3><p>${esc(d)}</p></div></div>`).join('')
+    :'<p class="vempty">Video sedang disiapkan. Silakan cek kembali sebentar lagi.</p>';
+}
+document.getElementById('vfilters').addEventListener('click',e=>{const b=e.target.closest('button');if(b)renderVids(b.dataset.cat)});
+renderVids('Semua');
+document.getElementById('vids').addEventListener('play',e=>{document.querySelectorAll('#vids video').forEach(v=>{if(v!==e.target)v.pause()})},true);
+
+const pages=['tentang','keahlian','karya','video','jasa','kontak'];
 const icoBack='<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>';
 let lbList=[],lbI=0;
 function renderDetail(slug){
@@ -447,6 +481,7 @@ function show(id){
   const nav=page==='detail'?'karya':page;
   document.querySelectorAll('.rlink[data-go]').forEach(b=>{const on=b.dataset.go===nav;b.classList.toggle('on',on);b.setAttribute('aria-current',on?'page':'false')});
   lbClose();
+  if(page!=='video') document.querySelectorAll('#vids video').forEach(v=>v.pause());
   window.scrollTo(0,0);
 }
 const baseTitle=document.title;

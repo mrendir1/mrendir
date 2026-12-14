@@ -120,3 +120,15 @@ const jasa = [
  ['Kelola Konten Media Sosial','Perencanaan konten, desain, copywriting, dan jadwal unggah untuk Instagram dan TikTok.','Content plan · Desain · Caption','']
 ];
 
+
+/* =========================================================
+   HALAMAN VIDEO
+   Satu baris = satu video. Paling atas tampil paling depan.
+   ['Kategori', 'Judul', 'Keterangan singkat', 'nama-file', 'horizontal' atau 'vertikal']
+   - File video : assets/video/nama-file.mp4 (MP4 H.264, sebaiknya < 25 MB)
+   - Sampul     : assets/video/nama-file.jpg (gambar pratinjau sebelum diputar)
+   Contoh:
+   ['Animasi Edukasi','Ai Sensei — Preview','Cuplikan animasi edukasi bahasa Jepang (54 bab).','ai-sensei-preview','horizontal'],
+   ========================================================= */
+const videos = [
+];
